@@ -1,0 +1,9 @@
+transaction_id,account_id,txn_date,value_date,description,txn_type,amount,currency,merchant_category_code,balance,channel,counterparty_account,counterparty_bank_code
+T0001,A1001,2025-03-05,05/03/2025,POS Purchase - BigBazaar ,debit,"-1,249.50",inr,5411," 52,340.75 ",CARD,,
+T0002,A1001,05/03/25,2025-03-06,Salary Credit - ACME Corp,CREDIT,"85,000",INR,,"137,340.75",NEFT,ACME12345,HDFC0001234
+T0003,A1002,"Mar 7, 2025",07-03-2025,ATM Withdrawal,Debit,"(5,000.00)",INR ,6011,"32,500",ATM,,
+T0004,A1003,2025/03/08,2025/03/09,UPI Transfer to @food-delivery,debit ,₹499.00,INR,5812,"19,501.00",UPI,abcd@ybl,
+T0004,A1003,2025/03/08,2025/03/09,UPI Transfer to @food-delivery,debit ,₹499.00,INR,5812,"19,501.00",UPI,abcd@ybl,
+T0005,A9999,2025-13-01,2025-01-13,Reversal ,Cr,+250.75 USD,usd,,"20,000.00",SWIFT,US123,BOFAUS3N
+T0006,A1002,,,IMPS to 9876,DEBIT,-2000,INR,,"30,500",IMPS,9876,
+T0007,A1001,2025-03-10,2025-03-10,Interest Credit,credit,45.3,INR,,"137,386.05",SYSTEM,,

@@ -1,0 +1,5 @@
+gl_date,gl_account,description,debit,credit,currency,cost_center,reference
+2025-03-11,400100,Interest Income,,"1,234.56",INR,CC01,GLREF001
+2025/03/11,500200,Card Fees,(125.00),,INR,CC01,GLREF002
+11-03-2025,100000,Cash ,500,500,INR,CC02,GLREF003
+"Mar 12, 2025",999999,Rounding,,-0.01,INR,,

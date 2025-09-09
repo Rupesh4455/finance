@@ -1,0 +1,5 @@
+account_id,customer_id,account_type,open_date,close_date,status,currency,branch_code,ifsc,interest_rate,overdraft_limit,credit_limit
+A1001,C001,SAVINGS,2020-01-10,,ACTIVE,INR,BLR001,HDFC0001234,3.5%,0,
+A1002,C003,CURRENT,2019/05/20,,Active,INR,MUM002,ICIC0005678,0.00,"100,000",
+A1003,C002,SALARY,10-06-2021,,ACTIVE,inr,BLR003,SBIN0004321,3,,
+A7777,C999,CREDIT_CARD,2022-12-01,,ACTIVE,INR,DEL001,HDFC0002222,,,"2,50,000"

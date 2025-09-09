@@ -1,0 +1,5 @@
+customer_id,name,email,phone,dob,kyc_status,pan,address_line1,city,state,postal_code,country,risk_rating,created_at
+C001,Ravi Kumar,ravi.kumar@example.com,+91 98765 43210,1989-07-14,VERIFIED,ABCDE1234F,"12, MG Road",Bengaluru,Karnataka,560001,India,Low,2023-02-05
+C002,  Ananya  Singh,ananya.singh@EXAMPLE.COM,9876543210,14/08/1992,pending,abcde1234f,45 Park Street,Kolkata,WB,700016,India,medium,2024/11/30
+C003,Mohd. Irfan,,(022) 1234-5678,"Aug 1, 1985",VERIFIED,A1CDE1234F,"Flat 9, Green View",Mumbai,Maharashtra,400001,India,High,2025-01-15
+C003,Mohammad Irfan,irfan@example.com,02212345678,1985/08/01,VERIFIED,A1CDE1234F,"Flat 9, Green View",Mumbai,MH,400001,India,HIGH,2025-01-15

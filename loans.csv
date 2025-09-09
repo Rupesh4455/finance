@@ -1,0 +1,4 @@
+loan_id,customer_id,principal,interest_rate,start_date,end_date,tenure_months,emi,collateral_type,status
+L001,C001,"500,000",8.5%,2022-06-01,2027-05-31,60,"10,253.67",FD,ACTIVE
+L002,C002,250000,"8,25%",01/09/2023,,36,"₹7,890",,ACTIVE
+L003,C004,150000,0.0825,"Sept 15, 2021",2024-09-14,36,-5000,Car,Closed
